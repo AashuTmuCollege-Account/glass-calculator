@@ -14,6 +14,11 @@ Or serve it:
 python3 -m http.server 8000
 ```
 
+Or use it Live here
+
+https://aashutmucollege-account.github.io/glass-calculator/
+
+
 ## What it does
 
 - **One UI key order:** `AC ⌫ % ÷` on top, `± 0 . =` on the bottom row
